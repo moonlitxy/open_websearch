@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log*
+
+# 构建输出
+build/
+dist/
+*.tsbuildinfo
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.claude/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 缓存
+.npm-cache/
+.cache/
+temp/
+tmp/
+
+# Docker
+*.dockerignore
